@@ -26,4 +26,6 @@ public class EmpTecnico extends Empleado implements AsignableEnEmpresa{
                 ", sueldo="  +
                 '}';
     }
+
+
 }
